@@ -1,0 +1,48 @@
+Nov 28 17:58:38 kali systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Nov 28 17:58:38 kali sshd[9152]: Server listening on 0.0.0.0 port 22.
+Nov 28 17:58:38 kali sshd[9152]: Server listening on :: port 22.
+Nov 28 17:58:38 kali systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Nov 28 18:13:08 kali sshd-session[16693]: Received disconnect from 127.0.0.1 port 38484:11: Bye Bye [preauth]
+Nov 28 18:13:08 kali sshd-session[16693]: Disconnected from authenticating user victim 127.0.0.1 port 38484 [preauth]
+Nov 28 18:13:08 kali unix_chkpwd[16713]: password check failed for user (victim)
+Nov 28 18:13:08 kali sshd-session[16701]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=victim
+Nov 28 18:13:08 kali sshd-session[16701]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 28 18:13:08 kali sshd-session[16701]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 28 18:13:08 kali sshd-session[16701]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Nov 28 18:13:08 kali sshd-session[16701]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'victim')
+Nov 28 18:13:08 kali unix_chkpwd[16715]: password check failed for user (victim)
+Nov 28 18:13:08 kali sshd-session[16702]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=victim
+Nov 28 18:13:08 kali sshd-session[16702]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 28 18:13:08 kali sshd-session[16702]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 28 18:13:08 kali sshd-session[16702]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Nov 28 18:13:08 kali sshd-session[16702]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'victim')
+Nov 28 18:13:08 kali sshd-session[16704]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=victim
+Nov 28 18:13:08 kali sshd-session[16704]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 28 18:13:08 kali sshd-session[16704]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 28 18:13:08 kali sshd-session[16704]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Nov 28 18:13:08 kali sshd-session[16704]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'victim')
+Nov 28 18:13:08 kali unix_chkpwd[16717]: password check failed for user (victim)
+Nov 28 18:13:08 kali sshd-session[16710]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=victim
+Nov 28 18:13:08 kali sshd-session[16710]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 28 18:13:08 kali sshd-session[16710]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 28 18:13:08 kali sshd-session[16710]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Nov 28 18:13:08 kali sshd-session[16710]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'victim')
+Nov 28 18:13:08 kali unix_chkpwd[16718]: password check failed for user (victim)
+Nov 28 18:13:08 kali sshd-session[16705]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=victim
+Nov 28 18:13:08 kali sshd-session[16705]: pam_winbind(sshd:auth): getting password (0x00000388)
+Nov 28 18:13:08 kali sshd-session[16705]: pam_winbind(sshd:auth): pam_get_item returned a password
+Nov 28 18:13:08 kali sshd-session[16705]: pam_winbind(sshd:auth): request wbcLogonUser failed: WBC_ERR_WINBIND_NOT_AVAILABLE, PAM error: PAM_AUTHINFO_UNAVAIL (9)!
+Nov 28 18:13:08 kali sshd-session[16705]: pam_winbind(sshd:auth): internal module error (retval = PAM_AUTHINFO_UNAVAIL(9), user = 'victim')
+Nov 28 18:13:09 kali sshd-session[16703]: Accepted password for victim from 127.0.0.1 port 38506 ssh2
+Nov 28 18:13:09 kali sshd-session[16703]: pam_unix(sshd:session): session opened for user victim(uid=1001) by victim(uid=0)
+Nov 28 18:13:09 kali sshd-session[16703]: pam_unix(sshd:session): session closed for user victim
+Nov 28 18:13:10 kali sshd-session[16704]: Failed password for victim from 127.0.0.1 port 38516 ssh2
+Nov 28 18:13:10 kali sshd-session[16710]: Failed password for victim from 127.0.0.1 port 38538 ssh2
+Nov 28 18:13:10 kali sshd-session[16702]: Failed password for victim from 127.0.0.1 port 38492 ssh2
+Nov 28 18:13:11 kali sshd-session[16701]: Failed password for victim from 127.0.0.1 port 38490 ssh2
+Nov 28 18:13:11 kali sshd-session[16705]: Failed password for victim from 127.0.0.1 port 38528 ssh2
+Nov 28 18:13:12 kali sshd-session[16701]: Connection closed by authenticating user victim 127.0.0.1 port 38490 [preauth]
+Nov 28 18:13:12 kali sshd-session[16702]: Connection closed by authenticating user victim 127.0.0.1 port 38492 [preauth]
+Nov 28 18:13:12 kali sshd-session[16704]: Connection closed by authenticating user victim 127.0.0.1 port 38516 [preauth]
+Nov 28 18:13:12 kali sshd-session[16710]: Connection closed by authenticating user victim 127.0.0.1 port 38538 [preauth]
+Nov 28 18:13:12 kali sshd-session[16705]: Connection closed by authenticating user victim 127.0.0.1 port 38528 [preauth]
